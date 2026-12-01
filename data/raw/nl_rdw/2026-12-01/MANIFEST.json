@@ -1,0 +1,14 @@
+{
+  "gekentekende_voertuigen_agg.json": {
+    "downloaded_at": "2026-12-01T21:12:27+00:00",
+    "sha256": "fc3d09c856c37e072c165ec7f4477d9c85c043ea1ce75660091a65d87998e7c6",
+    "size_bytes": 16767683,
+    "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json"
+  },
+  "query.json": {
+    "downloaded_at": "2026-12-01T21:12:27+00:00",
+    "sha256": "ef12e613ed63a3a4570421b3e3df86976dc62639f68335cedbe3bea53b31d407",
+    "size_bytes": 425,
+    "url": null
+  }
+}
